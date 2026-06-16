@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="conteiner" id="home">
+      <header class="header">
+        <img class="logo" src="img/image 2.png" alt="img" />
+        <p class="text__header">Ліблія</p>
+        <input type="checkbox" id="burger" />
+        <label for="burger">
+          <img src="img/burgerline.png" alt="" class="header__line" />
+          <img src="img/burgercross.png" alt="" class="header__cross" />
+        </label>
+        <nav class="header__navigation">
+          <ul class="header__list">
+            <li class="header__item">
+              <a href="#home" class="header__link">Головна</a>
+            </li>
+            <li class="header__item">
+              <a href="" class="header__link">Колекція</a>
+            </li>
+            <li class="header__item">
+              <a href="" class="header__link">Про нас</a>
+            </li>
+            <li class="header__item">
+              <a href="#contact" class="header__link">Контакти</a>
+            </li>
+          </ul>
+          <img src="img/Button.png" alt="" class="button__photo" />
+          <button class="header__button">
+            <p class="header__text">Замовити</p>
+          </button>
+        </nav>
+      </header>
+      <main>
+        <section class="hiro">
+          <div class="div__hiro">
+            <img class="icon__hiro" src="img/star.png" alt="icon" />
+            <p class="text__hiro">Ручна вишивка · Преміум якість</p>
+          </div>
+
+          <div class="hiro__content">
+            <div class="hiro__left">
+              <h1 class="hiro__text">
+                Відчуй
+                <span class="span__hiro">справжню</span>
+                жіночність
+              </h1>
+
+              <p class="hiro__text2">
+                Ексклюзивні вироби з ручною вишивкою, що підкреслюють вашу
+                природну красу та унікальність
+              </p>
+
+              <div class="hiro__buttons">
+                <button class="botton__hiro">Переглянути колекцію →</button>
+
+                <button class="botton__hiro2">Індивідуальне замовлення</button>
+              </div>
+
+              <div class="hiro__stats">
+                <div class="stat">
+                  <h3>500+</h3>
+                  <p>Задоволених клієнтів</p>
+                </div>
+
+                <div class="stat">
+                  <h3>100%</h3>
+                  <p>Ручна робота</p>
+                </div>
+
+                <div class="stat">
+                  <h3>5+</h3>
+                  <p>Років досвіду</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hiro__right">
+              <img class="hirofoto" src="img/big__foto (4).png" alt="Вишивка" />
+            </div>
+          </div>
+        </section>
+       <div class="Features">
+          <p class="Featuresbeforetitle">Чому обирають нас</p>
+          <h2 class="Features__title">Особливості бренду</h2>
+          <p class="Features__subtitle">Ми поєднуємо традиційні техніки вишивки з сучасним дизайном</p>
+          <div class="Features__div">
+            <div class="divFeaturesblock">
+              <img src="img/Container (4).png" alt="img">
+              <h2 class="block__title">Ручна робота</h2>
+              <p class="block__text">Кожен виріб створюється вручну з любов'ю та увагою до деталей</p>
+            </div>
+            <div class="divFeaturesblock">
+              <img src="img/Container (1).png" alt="img">
+              <h2 class="block__title">Унікальність</h2>
+              <p class="block__text">Ексклюзивні дизайни, які неможливо знайти у масовому виробництві</p>
+            </div>
+            <div class="divFeaturesblock">
+              <img src="img/Container (5).png" alt="img">
+              <h2 class="block__title">Якість</h2>
+              <p class="block__text">Преміум матеріали та безкомпромісна якість виконання</p>
+            </div>
+            <div class="divFeaturesblock">
+              <img src="img/Container (3).png" alt="img">
+              <h2 class="block__title">Індивідуальний підхід</h2>
+              <p class="block__text">Можливість створення виробу за вашими побажаннями</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery">
+          <h1 class="gallery__h1">Наша колекція</h1>
+          <p class="p__container">
+            Оберіть виріб, що відображає вашу індивідуальність
+          </p>
+
+          <div class="collection">
+            <div class="element__all active" data-category="all">
+              <span class="span__all">Всі</span>
+            </div>
+            <div class="element" data-category="corset">
+              <span class="span__element">Корсети</span>
+            </div>
+            <div class="element" data-category="dress">
+              <span class="span__element">Одяг</span>
+            </div>
+            <div class="element" data-category="accessories">
+              <span class="span__element">Аксесуари</span>
+            </div>
+            <div class="element" data-category="jewelry">
+              <span class="span__element">Прикраси</span>
+            </div>
+          </div>
+
+          <div class="photos">
+            <div class="photo__block" data-category="corset">
+              <img src="img/korset.png" alt="" class="image" />
+              <p class="p__photo">Корсет з квітковою вишивкою</p>
+              <p class="p__number"> <a href="https://www.instagram.com/lib_liya.ua/?utm_source=ig_web_button_share_sheet" class="galerry__link"> 3500 грн</a></p>
+            </div>
+
+            <div class="photo__block" data-category="accessories">
+              <img src="img/sumka.png" alt="" class="image" />
+              <p class="p__photo">Вишита сумка</p>
+              <p class="p__number"><a href="https://www.instagram.com/lib_liya.ua/?utm_source=ig_web_button_share_sheet" class="galerry__link">2300 грн</a></p>
+            </div>
+
+            <div class="photo__block" data-category="dress">
+              <img src="img/suknia.png" alt="" class="image" />
+              <p class="p__photo">Сукня з червоними розами</p>
+              <p class="p__number"><a href="https://www.instagram.com/lib_liya.ua/?utm_source=ig_web_button_share_sheet" class="galerry__link">6900 грн</a></p>
+            </div>
+
+            <div class="photo__block" data-category="jewelry">
+              <img src="img/kulon.png" alt="" class="image" />
+              <p class="p__photo">Набір прикрас Кулон та Сережки</p>
+              <p class="p__number"><a href="https://www.instagram.com/lib_liya.ua/?utm_source=ig_web_button_share_sheet" class="galerry__link">1200 грн</a></p>
+            </div>
+
+            <div class="photo__block hidden" data-category="corset">
+              <img src="img/korset2.png" alt="" class="image" />
+              <p class="p__photo">Корсет оздоблений лавандою</p>
+              <p class="p__number"><a href="https://www.instagram.com/lib_liya.ua/?utm_source=ig_web_button_share_sheet" class="galerry__link">3500 грн</a></p>
+            </div>
+
+            <div class="photo__block hidden" data-category="accessories">
+              <img src="img/sumka2.png" alt="" class="image" />
+              <p class="p__photo">
+                Сумка з бавовняного шнура оздоблена рожевими трояндами
+              </p>
+              <p class="p__number"><a href="https://www.instagram.com/lib_liya.ua/?utm_source=ig_web_button_share_sheet" class="galerry__link">2300 грн</a></p>
+            </div>
+          </div>
+          <div class="thing">
+            <h3 class="thing__title">Створіть свій ідеальний виріб</h3>
+
+            <p class="p__thing">
+              Налаштуйте виріб під себе всього за кілька кроків
+            </p>
+            <div class="img__thing">
+              <img src="img/stark.png" alt="" />
+              <img src="img/palitra.png" alt="" />
+              <img src="img/line.png" alt="" />
+            </div>
+
+            <div class="thing__type">
+              <p class="p__type">Оберіть тип виробу</p>
+              <p class="p__thing">Оберіть один з варіантів</p>
+
+              <div class="div__tools">
+                <div class="tools">Корсет</div>
+                <div class="tools">Блуза</div>
+                <div class="tools">Сукня</div>
+                <div class="tools">Аксесуар</div>
+              </div>
+            </div>
+
+    <div class="trused">
+              <h2 class="trused__title">Чому нам довіряють</h2>
+              <p class="trused__subtitle">
+                Ваша впевненість та комфорт - наш пріоритет
+              </p>
+              <div class="trused__bOCS">
+                <div class="trused__block">
+                  <img src="img/Container (5).png" alt="img" />
+                  <h2 class="block__title">Гарантія якості</h2>
+                  <p class="block__text">
+                    100% гарантія повернення коштів протягом 14 днів
+                  </p>
+                </div>
+                <div class="trused__block">
+                  <img src="img/Container (6).png" alt="img" />
+                  <h2 class="block__title">Сертифіковано</h2>
+                  <p class="block__text">
+                    Використовуємо лише сертифіковані матеріали
+                  </p>
+                </div>
+                <div class="trused__block">
+                  <img src="img/Container (7).png" alt="img" />
+                  <h2 class="block__title">Швидка доставка</h2>
+                  <p class="block__text">
+                    Доставка по всій Україні за 2-3 робочих дні
+                  </p>
+                </div>
+                <div class="trused__block">
+                  <img src="img/Container (8).png" alt="img" />
+                  <h2 class="block__title">Безкоштовна доставка</h2>
+                  <p class="block__text">При замовленні від 3000 грн</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section class="questions">
+          <h2 class="questions__title">Часті запитання</h2>
+          <p class="p__questions">
+            Знайдіть відповіді на найпоширеніші запитання
+          </p>
+
+          <div class="div__answer div__answer--head">
+            <p class="p__reason">Скільки часу займає виготовлення виробу?</p>
+            <p class="p__answer">
+              Час виготовлення залежить від складності виробу. Зазвичай це 7-14
+              робочих днів. Для індивідуальних замовлень термін може бути
+              більшим - ми обов'язково узгоджуємо його з вами під час оформлення
+            </p>
+          </div>
+
+          <div class="div__answer">
+            <p class="p__reason">
+              Чи можна замовити виріб за індивідуальними мірками?
+            </p>
+            <p class="p__answer">
+              Так, ми приймаємо замовлення за індивідуальними мірками. Це
+              дозволяє створити виріб, який ідеально підійде саме вам. Для
+              оформлення такого замовлення зв'яжіться з нами та надайте
+              необхідні параметри
+            </p>
+          </div>
+
+          <div class="div__answer">
+            <p class="p__reason">Які матеріали ви використовуєте?</p>
+            <p class="p__answer">
+              Для пошиття та вишивки ми використовуємо якісні натуральні
+              матеріали: льон, бавовну та змішані тканини. Усі матеріали
+              ретельно відбираються, щоб забезпечити комфорт, довговічність і
+              гарний вигляд виробів
+            </p>
+          </div>
+
+          <div class="div__answer">
+            <p class="p__reason">Як доглядати за виробами з вишивкою?</p>
+            <p class="p__answer">
+              Рекомендуємо прати вироби при температурі 30–40°C у делікатному
+              режимі. Не використовуйте відбілювачі та агресивні мийні засоби.
+              Прасувати виріб бажано з виворітного боку або через тонку тканину
+            </p>
+          </div>
+
+          <div class="div__answer">
+            <p class="p__reason">Чи можна повернути або обміняти товар?</p>
+            <p class="p__answer">
+              Так, ви можете повернути або обміняти товар. Для цього виріб
+              повинен зберігати товарний вигляд, не мати слідів використання та
+              бути повернений у встановлений термін після отримання
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer" id="contact">
+        <h2 class="footer__title">Ліблія</h2>
+        <p class="foter__text">
+          Ексклюзивні вироби з ручною вишивкою, що підкреслюють вашу природну
+          красу та унікальність
+        </p>
+        <div class="footer__contact">
+          <div class="contact__container">
+            <img src="img/Icon.png" alt="" class="contact__logo" />
+            <a href="" class="footer__link">bagnyk.kristin@gmail.com</a>
+          </div>
+          <div class="contact__container">
+            <img src="img/phone.png" alt="" class="contact__logo" />
+            <a href="" class="footer__link">+380976760195</a>
+          </div>
+          <div class="contact__container">
+            <img src="img/location.png" alt="" class="contact__logo" />
+            <a href="" class="footer__link">М. Івано-Франківськ</a>
+          </div>
+          <div class="footer__massage">
+            <a
+              href="https://www.instagram.com/lib_liya.ua/?utm_source=ig_web_button_share_sheet"
+              class="footer__link"
+            >
+              <img src="img/instagram.png" alt="" class="contact" />
+            </a>
+            <a href="" class="footer__link">
+              <img src="img/facebook.png" alt="" class="contact" />
+            </a>
+            <a href="" class="footer__link">
+              <img src="img/yutube.png" alt="" class="contact" />
+            </a>
+          </div>
+        </div>
+        <div class="container__producation">
+          <p class="text__title">Продукція</p>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a href="" class="footer__link">Корсети</a>
+            </li>
+            <li class="footer__item">
+              <a href="" class="footer__link">Одяг</a>
+            </li>
+            <li class="footer__item">
+              <a href="" class="footer__link">Аксесуари</a>
+            </li>
+            <li class="footer__item">
+              <a href="" class="footer__link">Прикраси</a>
+            </li>
+          </ul>
+        </div>
+        <div class="container__company">
+          <p class="text__title">Компанія</p>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a href="" class="footer__link">Про нас</a>
+            </li>
+            <li class="footer__item">
+              <a href="" class="footer__link">Контакти</a>
+            </li>
+            <li class="footer__item">
+              <a href="" class="footer__link">Блог</a>
+            </li>
+            <li class="footer__item">
+              <a href="" class="footer__link">Доставка</a>
+            </li>
+          </ul>
+        </div>
+        <div class="container__support">
+          <p class="text__title">Підтримка</p>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a href="" class="footer__link">FAQ</a>
+            </li>
+            <li class="footer__item">
+              <a href="" class="footer__link">Повернення</a>
+            </li>
+            <li class="footer__item">
+              <a href="" class="footer__link">Догляд</a>
+            </li>
+            <li class="footer__item">
+              <a href="" class="footer__link">Розміри</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__polituca">
+          <p class="footer__text">© 2026 Ліблія. Всі права захищено.</p>
+          <div class="polituca__conteiner">
+            <p class="footer__text">Політика конфіденційності</p>
+            <p class="footer__text">Умови використання</p>
+          </div>
+        </div>
+      </footer>
+            <script>
+        const answers = document.querySelectorAll(".div__answer");
+
+        answers.forEach((item) => {
+          item.addEventListener("click", () => {
+            answers.forEach((el) => {
+              if (el !== item) {
+                el.classList.remove("active");
+              }
+            });
+
+            item.classList.toggle("active");
+          });
+        });
+
+        const buttons = document.querySelectorAll(
+          ".collection [data-category]",
+        );
+        const items = document.querySelectorAll(".photo__block");
+
+        buttons.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const filter = btn.dataset.category;
+
+            items.forEach((item) => {
+              const category = item.dataset.category;
+
+              if (filter === "all" || filter === category) {
+                item.style.display = "flex";
+              } else {
+                item.style.display = "none";
+              }
+            });
+
+            buttons.forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+          });
+        });
+      </script>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,248 @@
+/* .hiro{
+    background:linear-gradient(135deg, #FDFBF9 0%, #FBF9F6 16.67%, #FAF6F3 33.33%, #F8F4F0 50%, #F7F2ED 62.5%, #F6F0EA 75%, #F5EFE7 87.5%, #F4EDE4 100%);
+}
+.div__hiro{
+    display: flex;
+     margin-top:30px;
+}
+.icon__hiro{
+    margin-top:80px;
+    margin-left:20px;
+} 
+.text__hiro{
+    font-size:14px;
+    font-weight:bold;
+    margin-top:80px;
+    margin-left:10px;
+}
+.hiro__text{
+    font-size:60px;
+}
+.span__hiro{
+    background: linear-gradient(90deg, #C89F6F 0%, #CAA374 7.14%, #CDA67A 14.29%, #CFAA7F 21.43%, #D1AE84 28.57%, #D4B28A 35.71%, #D6B68F 42.86%, #D8B995 50%, #DABD9A 57.14%, #DDC19F 64.29%, #DFC5A5 71.43%, #E1C9AA 78.57%, #E3CCAF 85.71%, #E6D0B5 92.86%, #E8D4BA 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+.hiro__text2{
+    font-size:20px;
+}
+.botton__hiro{
+    background-color:#C89F6F;
+    margin-top:10px;
+    box-shadow: 0px 10px 15px -3px rgba(200, 159, 111, 0.2), 0px 4px 6px -4px rgba(200, 159, 111, 0.2);
+    border-radius: 16px;
+    padding:18px;
+    color:white;
+}
+.botton__hiro2{
+    background-color:white;
+    margin-top:10px;
+    box-shadow: 0px 10px 15px -3px rgba(200, 159, 111, 0.2), 0px 4px 6px -4px rgba(200, 159, 111, 0.2);
+    border-radius: 16px;
+    padding:18px;
+    color:black;
+}
+.div__hiro{
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 32px 0px 0px;
+gap: 31.98px;
+margin-top:-15px;
+} */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.hiro{
+    background: linear-gradient(
+        135deg,
+        #FDFBF9 0%,
+        #FBF9F6 16.67%,
+        #FAF6F3 33.33%,
+        #F8F4F0 50%,
+        #F7F2ED 62.5%,
+        #F6F0EA 75%,
+        #F5EFE7 87.5%,
+        #F4EDE4 100%
+    );
+
+    padding:20px;
+}
+
+.div__hiro{
+    display:flex;
+    align-items:center;
+    gap:8px;
+
+    width:max-content;
+
+    padding:8px 14px;
+
+    border:1px solid #E5D9CB;
+    border-radius:999px;
+
+    margin-bottom:25px;
+}
+
+.icon__hiro{
+    width:16px;
+}
+
+.text__hiro{
+    font-size:14px;
+    color:#666;
+}
+
+.hiro__content{
+    display:flex;
+    flex-direction:column;
+}
+
+.hiro__text{
+    font-size:56px;
+    line-height:1.05;
+    font-weight:500;
+}
+
+.span__hiro{
+    display:block;
+
+    background: linear-gradient(
+        90deg,
+        #C89F6F,
+        #E8D4BA
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hiro__text2{
+    margin-top:20px;
+
+    font-size:20px;
+    line-height:1.6;
+
+    color:#666;
+}
+
+.hiro__buttons{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+    margin-top:30px;
+}
+
+.botton__hiro{
+    padding:18px 24px;
+
+    border:none;
+    border-radius:16px;
+
+    background:#C89F6F;
+    color:white;
+
+    cursor:pointer;
+}
+
+.botton__hiro2{
+    padding:18px 24px;
+
+    border:1px solid #ddd;
+    border-radius:16px;
+
+    background:white;
+
+    cursor:pointer;
+}
+
+.hiro__stats{
+    display:flex;
+    justify-content:space-between;
+
+    margin-top:35px;
+    gap:15px;
+}
+
+.stat h3{
+    font-size:32px;
+    margin-bottom:5px;
+}
+
+.stat p{
+    font-size:14px;
+    color:#666;
+}
+
+.hiro__foto{
+    width:100%;
+    margin-top:35px;
+
+    border-radius:24px;
+
+    display:block;
+}
+
+@media (min-width:736px){
+
+    .hiro{
+        padding:40px;
+    }
+
+    .hiro__content{
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:40px;
+        align-items:center;
+    }
+
+    .hiro__foto{
+        margin-top:0;
+    }
+
+    .hiro__buttons{
+        flex-direction:row;
+    }
+
+    .botton__hiro,
+    .botton__hiro2{
+        width:auto;
+    }
+}
+
+@media (min-width:1151px){
+
+    .hiro{
+        width:100%;
+        margin:auto;
+        padding:60px;
+    }
+
+    .hiro__content{
+        gap:80px;
+    }
+
+    .hiro__text{
+        font-size:88px;
+    }
+
+    .hiro__text2{
+        max-width:500px;
+    }
+
+    .hiro__foto{
+        max-width:500px;
+        justify-self:end;
+    }
+
+    .hiro__stats{
+        justify-content:flex-start;
+        gap:60px;
+    }
+}

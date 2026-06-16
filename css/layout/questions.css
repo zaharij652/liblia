@@ -1,0 +1,120 @@
+
+.questions{
+width:100%;
+background-color:#FDFBF9;
+display:flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 24px 0;
+}
+.questions__title{
+font-family: 'Inter';
+font-style: normal;
+font-weight: 300;
+font-size: 32px;
+line-height: 40px;
+text-align: center;
+color: #1A1A1A;
+}
+.p__questions{
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+text-align: center;
+color: rgba(26, 26, 26, 0.6);
+margin-top:14px;
+}
+.div__answer--head{
+width:80%;
+box-sizing: border-box;
+background: rgba(255, 255, 255, 0.6);
+border: 1.17301px solid rgba(200, 159, 111, 0.1);
+box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.1), 0px 1px 2px -1px rgba(0, 0, 0, 0.1);
+border-radius: 16px;
+margin-top:15px;
+}
+.div__answer{
+width:80%;
+box-sizing: border-box;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 1.1731px 1.173px 1.17301px 1.17301px;
+background: rgba(255, 255, 255, 0.6);
+border: 1.17301px solid rgba(200, 159, 111, 0.1);
+box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.1), 0px 1px 2px -1px rgba(0, 0, 0, 0.1);
+border-radius: 16px;
+margin-top:14px;
+padding: 24px;
+}
+.p__reason{
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 28px;
+color: #1A1A1A;
+}
+.p__answer{
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 26px;
+color: rgba(26, 26, 26, 0.7);
+}
+
+
+.p__answer{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: rgba(26, 26, 26, 0.7);
+
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.3s;
+    margin-top: 0;
+}
+
+.div__answer.active .p__answer{
+    max-height: 200px;
+    margin-top: 12px;
+}
+
+.div__answer{
+    cursor: pointer;
+}
+.p__reason{
+    width: 100%;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 28px;
+    color: #1A1A1A;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.p__reason::after{
+    content: url(../../img/Icon.png);
+    font-size: 24px;
+    transition: transform 0.3s ease;
+}
+
+.div__answer.active .p__reason::after{
+    transform: rotate(180deg);
+}
+@media screen and (min-width:736px) and (max-width:1150px) {
+}
+
+@media screen and (min-width:1151px) {
+}

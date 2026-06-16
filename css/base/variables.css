@@ -1,0 +1,4 @@
+:root{
+    --bc-main:: linear-gradient(135deg, #FDFBF9 0%, #FBF9F6 16.67%, #FAF6F3 33.33%, #F8F4F0 50%, #F7F2ED 62.5%, #F6F0EA 75%, #F5EFE7 87.5%, #F4EDE4 100%);
+    --bc--:: linear-gradient(180deg, #FFFFFF 0%, rgba(244, 237, 228, 0.3) 100%);
+}
